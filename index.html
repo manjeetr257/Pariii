@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Parii ❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 20px;
+  max-width: 380px;
+  width: 90%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1.2s ease;
+}
+
+h1 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+button {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  border: none;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hidden {
+  display: none;
+}
+
+.name {
+  font-size: 24px;
+  color: #ff4d6d;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.signature {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #777;
+}
+
+audio {
+  margin-top: 18px;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Page 1 -->
+    <div id="step1">
+      <h1>I want to say something to you 💗</h1>
+      <p>Just listen for a moment…</p>
+      <button onclick="openMessage()">Open</button>
+    </div><!-- Page 2 -->
+<div id="step2" class="hidden">
+  <div class="name" id="typing"></div>
+  <p>
+    From the moment you came into my life,
+    everything started feeling a little more beautiful.
+    This is just a small way to tell you
+    how special you are to me.
+  </p>
+  <p>
+    I hope this brings a smile on your face,
+    because that smile means a lot to me ✨
+  </p>
+
+  <!-- Song Caption -->
+  <p style="font-size:14px;color:#ff4d6d;margin-bottom:8px;">🎶 Zara paas tu aa mere… ❤️</p>
+
+  <!-- Song (YouTube Embed) -->
+  <iframe width="100%" height="200" style="border-radius:14px;" 
+    src="https://www.youtube.com/embed/4adZ7AguVcw?autoplay=1&rel=0" 
+    title="Zara Paas Tu Aa Mere" 
+    frameborder="0" 
+    allow="autoplay; encrypted-media" 
+    allowfullscreen>
+  </iframe>
+
+  <p style="font-size:16px;color:#333;margin-top:18px;font-weight:500;">Will you always stay with me? 💖</p>
+
+  <div class="signature">— Manjeet</div>
+</div>
+
+  </div>  <script>
+    const text = "Parii ❤️";
+    let index = 0;
+
+    function typeEffect() {
+      if (index < text.length) {
+        document.getElementById('typing').innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 180);
+      }
+    }
+
+    function openMessage() {
+      document.getElementById('step1').classList.add('hidden');
+      document.getElementById('step2').classList.remove('hidden');
+      typeEffect();
+    }
+  </script></body>
+</html>
